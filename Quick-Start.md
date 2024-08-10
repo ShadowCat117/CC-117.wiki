@@ -1,0 +1,8 @@
+# Quick Start
+
+This page will go over two simple steps that are required before starting the more complex systems like guild promotions and inactivity thresholds.
+
+1. Probably the most important step. If there is a role in your server that you want the bot to be able to add/remove from members, make sure the CC-117 role is above it in your server hierarchy. For those who don't know, if you have the right permissions on your server go to server settings, roles and there you will see the role hierarchy. On desktop, select the 6 dots to the left of the role icon/name and drag the CC-117 role to be above any roles you want it to be able to add or remove. For mobile, head to the same place as desktop, but you will need to press the "Reorder" text before being able to drag the role up.
+If you do not want the bot to do any role management, this can be ignored.
+
+2. The admin role. By default, this will be set to the highest role in your hierarchy. The role is what users will need in order to run certain commands. You can set this by running the following command: `/config_roles option:Admin Role role:`, add your chosen role after the `role:`. When entering what role you want to use, Discord should show you a list of the roles in your server, simply select the one you want to use. NOTE: This role does not have to be below the CC-117 role in the hierarchy, but if say you want to use this role for labelling Chief's in your guild, then it will still need to be below it. Also be aware that there is another role option called "Administrator Role" this is NOT used here, that is a role used for labelling Wynncraft Administrators.
