@@ -1,1 +1,5 @@
-Welcome to the CC-117 wiki!
+# Welcome to the CC-117 wiki!
+
+Here you can find detailed instructions on how to use the bot effectively to manage your Wynncraft guild! If you are only interested in the information commands such as `/activehours` or `/lastlogins` then you likely won't need to read this as those will work out of the box, but setting up inactivity thresholds or promotion requirements are more complex and I would recommend reading this wiki for how they work.
+
+### Enjoy the bot, and if you have any issues or feature requests you can submit them to [the issues page](https://github.com/ShadowCat117/CC-117/issues)
