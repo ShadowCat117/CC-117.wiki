@@ -57,3 +57,7 @@ Config Commands
 * `/config_roles*` Takes in 2 inputs, the 1st is what role type you want to set such as `Owner Role` or `Bomb Bell Role` and the 2nd is what role you want to use for that type.
 * `/config_values*` Takes in 2 inputs, the 1st is what value you want to set such as `Captain Inactive Upper Threshold` or `War Level Requirement` and the 2nd input is what value you want to set for that option.
 * `/config_warroles*` Takes in 2 inputs, the 1st is what war role you want to set such as `Tank Role` or `Eco Role` and the 2nd is what role you want to use for that type.
+
+# Verification Commands
+* `/unverify` Will remove all of your roles that the bot manages and reset your nickname.
+* `/verify` Takes in 1 input which is a player username and will change your nickname to match that player and apply all relevant roles for that player.
