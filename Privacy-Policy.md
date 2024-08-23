@@ -1,0 +1,4 @@
+CC-117 only stores 2 types of data.
+
+1. Config files. These are per Discord server and only contain information set by the admins of that server. This data is not shared anywhere but is visible to members of that server via different commands. No data is automatically collected, it is all user set.
+2. Preferences for the `/activehours` command. This command has 2 options, a timezone and a sort preference. By interacting with the timezone selection or the sort preference, CC-117 will store the selected choice in a preferences file using your Discord User ID as a key, so that if you run the command in the future it can automatically apply your timezone and preferred sort order. This information is not shared anywhere and is visible only to those with direct access to CC-117. If you wish for your preference to be removed, please message me on Discord `@shadowcat117` and I would recommend not interacting with that command in the future.
