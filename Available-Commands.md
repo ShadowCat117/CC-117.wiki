@@ -22,3 +22,27 @@ Any command inputs that are guild or player identifiers are case insensitive, ho
 * `/sus` Takes in 1 input which is a player username and uses their stats to determine a "sus" level. Mainly used for determining if a user is an alt account.
 * `/trackedguilds` Returns a list of all guilds added to your tracked list and displays their average online members across a day, as well as how many of those are at the rank of captain or above, as well as how many are online and how many of those online are captains or above.
 * `/verified*` Returns a list of all members of your set guild and who in your server is verified as them.
+
+# Management Commands
+* `/addally*` Takes in 1 input which is a guild identifier (name or prefix) and will add the guild to the list of allies.
+* `/adddemotionexception*` Has a required input which is a player username and they must be a member of your set guild. The 2nd input is optional which will be the duration they are exempt for. Providing no value for this or entering a negative number will treat it as a permenant exemption. This value will decrease every day until it is removed.
+* `/addinactivityexception*`Has a required input which is a player username and they must be a member of your set guild. The 2nd input is optional which will be their custom threshold for inactivity. Providing no value for this or entering a negative number will treat it as they can be inactive forever.
+* `/addpromotionexception*` Has a required input which is a player username and they must be a member of your set guild. The 2nd input is optional which will be the duration they are exempt for. Providing no value for this or entering a negative number will treat it as a permenant exemption. This value will decrease every day until it is removed.
+* `/allies` Will return a list of all guilds set as allies.
+* `/banplayer*` Takes in 2 inputs, the 1st is a player username of who you want to ban from your guild, the 2nd is the reason why they are being banned.
+* `/createclassmessage*` This will create the message to choose class & archetype roles in the current channel.
+* `/createrolemessage*` This will create the message to choose certain role messages such as bomb bell or guild raids in the current channel.
+* `/createwarmessage*` This will create the message to choose war related roles in the current channel.
+* `/help` Will link you to this wiki.
+* `/removeally*` Takes in 1 input which is a guild identifier (name or prefix) which must be on the list of allies already and will remove them from that list.
+* `/removedemotionexception*` Takes in 1 input which is a player username which must already be on the demotion exception list and will remove them from that list.
+* `/removeinactivityexception*` Takes in 1 input which is a player username which must already be on the inactivity exception list and will remove them from that list.
+* `/removepromotionexception*` Takes in 1 input which is a player username which must already be on the promotion exception list and will remove them from that list.
+* `/setguild*` Takes in 1 input which is a guild identifier (name or prefix) and will set that guild as the one your server represents.
+* `/trackguild*` Takes in 1 input which is a guild identifier (name or prefix) and will add that guild to your list of tracked guilds.
+* `/unbanplayer*` Takes in 1 input which is a player username which must be already on the banned players list and will remove them from that list.
+* `/untrackguild* Takes in 1 input which is a guild identifier (name or prefix) which must be already on the tracked guilds list and will remove it from that list.
+* `/updateguildmembers` Takes in 1 input which is a guild identifier (name or prefix) and will update the members and ranks of that guild in the database so roles can be applied correctly.
+* `/updateplayer` Takes in 1 input which is a player username and will update that players stats in the database so roles can be applied correctly.
+* `/updateroles*` Will update the roles of all members of the server.
+* `/viewconfig*` Shows all of the values for the different config options.
