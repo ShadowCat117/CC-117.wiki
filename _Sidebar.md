@@ -9,3 +9,5 @@
   * [Messages](https://github.com/ShadowCat117/CC-117/wiki/Configs#messages)
   * [Promotions](https://github.com/ShadowCat117/CC-117/wiki/Configs#promotions)
   * [Values](https://github.com/ShadowCat117/CC-117/wiki/Configs#values)
+* [Terms of Service](https://github.com/ShadowCat117/CC-117/wiki/Terms-of-Service)
+* [Privacy Policy](https://github.com/ShadowCat117/CC-117/wiki/Privacy-Policy)
