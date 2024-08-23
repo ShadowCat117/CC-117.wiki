@@ -5,3 +5,7 @@
   * [Information Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#information-commands)
   * [Management Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#management-commands)
   * [Verification Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#verification-commands)
+* [Configs](https://github.com/ShadowCat117/CC-117/wiki/Configs)
+  * [Messages](https://github.com/ShadowCat117/CC-117/wiki/Configs#messages)
+  * [Promotions](https://github.com/ShadowCat117/CC-117/wiki/Configs#promotions)
+  * [Values](https://github.com/ShadowCat117/CC-117/wiki/Configs#values)
