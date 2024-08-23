@@ -4,3 +4,4 @@
 * [Available Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands)
   * [Information Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#information-commands)
   * [Management Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#management-commands)
+  * [Verification Commands](https://github.com/ShadowCat117/CC-117/wiki/Available-Commands#verification-commands)
