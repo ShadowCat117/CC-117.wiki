@@ -1,14 +1,16 @@
-This page will go into detail on some of the available configs for CC-117.
+This page will go into detail on some of the available configs for CC-117. Any `X` is used in place of a guild rank, such as Chief or Recruiter.
 
-# Messages
-* The message configs set via `/config_messages` must all be less than 1,000 characters in length.
+# Messages (`/config_messages`)
+* The message configs must all be less than 1,000 characters in length.
 * Use `\n` if you want text to appear on a new line.
 * For Join and Leave messages, if you want to @ the user on join and display their username when leaving, put `$user$` in the message where you want it to be displayed.
 
-# Promotions
-* TODO
+# Promotions (`/config_promotions`)
+* `X Time Requirement` is a forced requirement where players have to be in the guild for a set number of days before they can reach this rank. If you don't want this, set it to 0.
+* `X Requirements Count` is how many requirements must be met (not including the above time requirement or the verified requirement if set, see later) to achieve this promotion.
+* `Set X Promotion Requirement` is used to set the requirements for each rank. Select a `requirement` from the list such as `Contribution XP Requirement` or `Eco Requirement` and then set a `requirement_number` which is the value for that requirement. If you wanted 1,000,000 contributed XP to be a requirement for captain you would run `/config_promotions option:Set Captain Promotion Requirement requirement:Contribution XP Requirement requirement_number:1000000`. Requirements such as `War Build`, `Eco` and `Verified` do not require a `requirement_number` input. To remove a requirement, simply run the command without entering a `requirement_number` and that requirement will be removed, for the previously mentioned requirements that don't use a number this works the same, acting as a toggle. If you want to remove all requirements for a rank, simply choose the `None` option in the list of requirements.
 
-# Values
+# Values (`/config_values`)
 * `X Inactive Upper Threshold` and `X Inactive Lower Threshold` is the amount of days a player can be inactive for before they are marked for inactivity. The upper threshold is used when certain requirements are met and the lower threshold when they are not. See below for the requirements. You can set these both to the same so regardless of the requirements, the thresholds are the same.
 * `Inactivity Full Level Requirement` is used to give players with a character over a certain level an increased threshold.
 * `Extra Time % Increase` is the % increase to give players when they have a high enough level character. Set to 0 to give no extra time.
