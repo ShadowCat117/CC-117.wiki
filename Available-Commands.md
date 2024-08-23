@@ -46,3 +46,14 @@ Any command inputs that are guild or player identifiers are case insensitive, ho
 * `/updateplayer` Takes in 1 input which is a player username and will update that players stats in the database so roles can be applied correctly.
 * `/updateroles*` Will update the roles of all members of the server.
 * `/viewconfig*` Shows all of the values for the different config options.
+
+Config Commands
+* `/config_channels*` Takes in 2 inputs, the 1st is what channel type you want to set such as `Log channel` or `Join/Leave Channel` and the 2nd input is what channel you want to use for this type.
+* `/config_classroles*` Takes in 2 inputs, the 1st is what class/archetype you want to set such as `Warrior Role` or `Light Bender Role` and the 2nd input is what role you want to use for that type.
+* `/config_features*` Takes in 2 inputs, the 1st is what feature you want to toggle such as `Update Roles` or `Add Guild Prefixes` and the 2nd is if you want to enable or disable it.
+* `/config_levelroles*` Takes in 2 inputs, the 1st is what level you want the role to represent such as `75` or `105` and the 2nd is what role you want to use for that level.
+* `/config_message*` Takes in 2 inputs, the 1st is what message type you want to set such as `Join Message` or `War Message` and the 2nd is what you want the message to be.
+* `/config_promotions*` Takes in 2 inputs, the 1st is what promotion value you want to edit such as `Set Chief Promotion Requirement` or `Strategist Time Requirement` and the 2nd is what you want to set that value to. This will be a string of options for the `Set X Promotion Requirement` options and a number for the `X Time Requirement` and `X Requirements Count` options.
+* `/config_roles*` Takes in 2 inputs, the 1st is what role type you want to set such as `Owner Role` or `Bomb Bell Role` and the 2nd is what role you want to use for that type.
+* `/config_values*` Takes in 2 inputs, the 1st is what value you want to set such as `Captain Inactive Upper Threshold` or `War Level Requirement` and the 2nd input is what value you want to set for that option.
+* `/config_warroles*` Takes in 2 inputs, the 1st is what war role you want to set such as `Tank Role` or `Eco Role` and the 2nd is what role you want to use for that type.
