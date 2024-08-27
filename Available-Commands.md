@@ -34,6 +34,7 @@ Any command inputs that are guild or player identifiers are case insensitive, ho
 * `/createrolemessage*` This will create the message to choose certain role messages such as bomb bell or guild raids in the current channel.
 * `/createwarmessage*` This will create the message to choose war related roles in the current channel.
 * `/help` Will link you to this wiki.
+* `/invite` Will send the invite link for CC-117.
 * `/removeally*` Takes in 1 input which is a guild identifier (name or prefix) which must be on the list of allies already and will remove them from that list.
 * `/removedemotionexception*` Takes in 1 input which is a player username which must already be on the demotion exception list and will remove them from that list.
 * `/removeinactivityexception*` Takes in 1 input which is a player username which must already be on the inactivity exception list and will remove them from that list.
