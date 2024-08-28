@@ -17,6 +17,7 @@ Any command inputs that are guild or player identifiers are case insensitive, ho
 * `/lastlogins` Takes in 1 input which is a guild identifier (name or prefix) and will return a list of all the members of that guild ordered by how long it has been since they last logged in. It also shows their guild rank and highest character level.
 * `/online` Takes in 1 input which is a guild identifier (name or prefix) and will return the current online players in the guild along with their guild rank and current world. It will also show which world the guild is most active on, if more than 1 player is on a world and if any members are in streamer mode, the most recent logins will be shown.
 * `/playerbanner` Takes in 1 input which is a player username and will generate an image displaying some stats for that player, including their wars, total level and playtime.
+* `/playerstats` Takes in 1 input which is a player username and will display some stats about the player.
 * `/promotionexceptions*` This will show you a list of all the players you have added to your promotion exceptions.
 * `/promotionprogress` Takes in 1 input which is a player username and using the set promotion requirements will return the progress towards that players next rank.
 * `/sus` Takes in 1 input which is a player username and uses their stats to determine a "sus" level. Mainly used for determining if a user is an alt account.
