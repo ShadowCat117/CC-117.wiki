@@ -61,5 +61,6 @@ Config Commands
 * `/config_warroles*` Takes in 2 inputs, the 1st is what war role you want to set such as `Tank Role` or `Eco Role` and the 2nd is what role you want to use for that type. If you want to remove this role, then do not give a role for the 2nd input.
 
 # Verification Commands
+* `/ignoreme` Will prevent your roles from being updated with the automatic or manual mass role update.
 * `/unverify` Will remove all of your roles that the bot manages and reset your nickname.
 * `/verify` Takes in 1 input which is a player username and will change your nickname to match that player and apply all relevant roles for that player.
